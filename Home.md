@@ -8,7 +8,7 @@
 
 This wiki currently holds information regarding specific training bootcamps [GeneLab for Colleges and Universities (GL4U)](https://github.com/nasa/GeneLab-Training/tree/main/GL4U) has run or is running. As we are in the process of changing how we organize things, some prior GL4U bootcamps have their information organized in the primary github repository [here](https://github.com/nasa/GeneLab-Training/tree/main/GL4U).
 
-##GL4U Modules
+## GL4U Modules
 - [GL4U: Introduction]()  
 
 ## GL4U Bootcamps  
