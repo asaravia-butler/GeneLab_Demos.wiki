@@ -66,7 +66,6 @@ curl -L -o ~/GL4U-Intro-2023.zip https://figshare.com/ndownloader/files/41500734
 # unpacking
 unzip ~/GL4U-Intro-2023.zip -d ~/
 # that includes:
-    # 00-overview.ipynb
     # intro-notebooks/
     # intro-lectures/
 
@@ -84,7 +83,7 @@ cd ~/
 conda activate GL4U-Intro-2023
 
 # launching jupyter lab
-jupyter lab 00-overview.ipynb
+jupyter lab intro-notebooks/00-intro-overview.ipynb
 ```
 
 That conda environment will always need to be active (so our prompt should start with "(GL4U-Intro-2023)") if we want to run these Jupyter notebooks.
