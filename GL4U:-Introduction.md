@@ -41,10 +41,12 @@ The following command will create a conda environment called "GL4U-Intro-2023", 
 ```bash
 mamba create -n GL4U-Intro-2023 -y -c conda-forge -c bioconda -c defaults \
              jupyterlab=4.0.8 \
+             notebook=6.4.12 \
+             python=3.12.0 \
              bash_kernel=0.9.0 \
              r-irkernel=1.3.2 \
              coreutils=9.4 \
-             r-base=4.3.2 \
+             r-base>=4.3 \
              r-tidyverse=2.0.0 \
              fastqc=0.12.1 \
              multiqc=1.17 \
