@@ -9,7 +9,7 @@
 This wiki currently holds information regarding specific training bootcamps [GeneLab for Colleges and Universities (GL4U)](https://github.com/nasa/GeneLab-Training/tree/main/GL4U) has run or is running. As we are in the process of changing how we organize things, some prior GL4U bootcamps have their information organized in the primary github repository [here](https://github.com/nasa/GeneLab-Training/tree/main/GL4U).
 
 ## GL4U Modules
-- [GL4U: Introduction]()  
+- [GL4U: Introduction](https://github.com/asaravia-butler/GeneLab_Demos/wiki/GL4U:-Introduction)  
 
 ## GL4U Bootcamps  
 - [GL4U: Amplicon Sequencing 2023 Pilot at CSULA](https://github.com/nasa/GeneLab-Training/wiki/GL4U:-Amplicon-Sequencing-Bootcamp-2023-Pilot-at-CSULA)  
