@@ -77,7 +77,7 @@ Then we can activate the conda environment we created above, and launch the Jupy
 
 ```bash
 # changing into home directory
-cd ~/
+cd ~/GL4U-Intro-2023
 
 # activating conda environment
 conda activate GL4U-Intro-2023
