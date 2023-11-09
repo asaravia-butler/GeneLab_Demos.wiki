@@ -61,7 +61,7 @@ Still in our Unix-like environment, running this next code block will download a
 
 ```bash
 # downloading notebooks
-curl -L -o ~/GL4U-Intro-2023.zip https://figshare.com/ndownloader/files/41500734
+curl -L -o ~/GL4U-Intro-2023.zip https://figshare.com/ndownloader/files/43102507
 
 # unpacking
 unzip ~/GL4U-Intro-2023.zip -d ~/
